@@ -255,6 +255,13 @@ export const BUILDERS: Builder[] = [
     established: "",
     logo: "https://www.vianproperties.com/assets/logo-BXDZqLIm.svg",
   },
+  {
+    name: "Raghava",
+    tagline: "Project partner",
+    description: "Raghava Kollur is a featured villa opportunity supplied to Kairos for current project enquiries.",
+    projects: ["Raghava Kollur"],
+    established: "",
+  },
 ];
 
 export const FEATURED_PROJECTS: FeaturedProject[] = [
@@ -809,6 +816,45 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     specifications: [
       { category: "Project overview", details: ["4.5-acre residential development", "215 homes", "3 and 4 BHK apartments", "Walkable access to the Metro station, as described in the supplied brochure"] },
       { category: "Home sizes", details: ["Super built-up area: 1,868–2,632 sq. ft.", "Carpet area: 1,162–1,612 sq. ft."] },
+    ],
+  },
+  {
+    name: "Raghava Kollur",
+    builder: "Raghava",
+    category: "villa",
+    location: "Kollur, Hyderabad",
+    configurations: "4 BHK triplex villas · 335–400 sq. yd.",
+    highlights: [
+      "Private pool in every villa, as shown in the supplied promotional materials",
+      "50% payment now and 50% at handover, as advertised; confirm current terms in writing",
+      "Handover shown as 2027 in the supplied promotional materials",
+    ],
+    rera: "P01100008686",
+    indicativeStartingPrice: "Price on request",
+    priceNote: "No project price was supplied. Ask Kairos for current villa-specific pricing, availability and payment terms.",
+    detailsPage: "/projects/raghava-kollur",
+    coverImage: "/projects/raghava-kollur/hero.jpg",
+    overview: "Raghava Kollur is presented in the supplied promotional materials as a community of 4 BHK triplex villas in Kollur, Hyderabad, with 335–400 sq. yd. options and a private pool in every villa.",
+    quickFacts: [
+      { label: "Location", value: "Kollur, Hyderabad" },
+      { label: "Configuration", value: "4 BHK triplex villas" },
+      { label: "Plot range", value: "335–400 sq. yd." },
+      { label: "Private pool", value: "Shown for every villa" },
+      { label: "RERA", value: "P01100008686" },
+      { label: "Handover", value: "2027 shown in supplied material" },
+    ],
+    specifications: [
+      { category: "Villa profile", details: ["4 BHK triplex villas", "Plot sizes shown as 335–400 sq. yd.", "Private pool in every villa, as shown in the supplied promotional material"] },
+      { category: "Payment promotion", details: ["Promotional material shows 50% pay now and 50% at handover", "Handover is shown as 2027 in the supplied material", "Confirm the villa-specific agreement, payment schedule, taxes, charges and handover terms directly with the builder"] },
+      { category: "Location and registration", details: ["Kollur, Hyderabad", "TS RERA number shown in the supplied promotional material: P01100008686", "Verify the current RERA record, approvals and project documentation before booking"] },
+    ],
+    galleryImages: [
+      { src: "/projects/raghava-kollur/offer.jpg", alt: "Raghava Kollur villa offer and RERA details supplied by Kairos" },
+      { src: "/projects/raghava-kollur/villa-1.jpg", alt: "Raghava Kollur villa community visual" },
+      { src: "/projects/raghava-kollur/villa-2.jpg", alt: "Raghava Kollur triplex villa visual" },
+      { src: "/projects/raghava-kollur/villa-3.jpg", alt: "Raghava Kollur villa street visual" },
+      { src: "/projects/raghava-kollur/villa-4.jpg", alt: "Raghava Kollur clubhouse and private pool visual" },
+      { src: "/projects/raghava-kollur/villa-5.jpg", alt: "Raghava Kollur modern villa visual" },
     ],
   },
 ];
