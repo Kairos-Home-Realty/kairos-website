@@ -6,7 +6,7 @@ import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createPageMetadata({
   title: "Sattva Lago, Neopolis Kokapet",
-  description: "Explore Sattva Lago Phase 2 in Neopolis, Kokapet: towers, floor plans, amenities and supplied pre-launch price details.",
+  description: "Explore Sattva Lago Phase 2 in Neopolis, Kokapet: 3, 3.5 and 4 BHK residences from ₹4 Cr*, TG RERA P02400010916, plans, amenities and project video.",
   pathname: "/projects/sattva-lago",
 });
 

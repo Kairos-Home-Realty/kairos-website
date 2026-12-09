@@ -56,6 +56,7 @@ export interface FeaturedProject {
   coverImageFit?: "cover" | "contain";
   quickFacts?: { label: string; value: string }[];
   galleryImages?: { src: string; alt: string }[];
+  video?: string;
   priceTableRows?: { label: string; area?: string; amount: string }[];
   priceTableNote?: string;
   paymentSchedule?: { stage: string; percentage: string }[];

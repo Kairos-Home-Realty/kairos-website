@@ -434,6 +434,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     detailsPage: "/projects/sattva-lago",
     coverImage: "/projects/sattva-lago-masterplan.webp",
     masterLayout: "/projects/sattva-lago-masterplan.webp",
+    video: "/projects/sattva-lago-video.mp4",
     overview: "Sattva Lago is presented in the supplied project update as Phase 2 at Neopolis, Kokapet. The update describes a 10-acre community with five G+46 towers and 1,261 homes. Towers 3, 4 and 5 are listed as open for sale in that update; availability can change.",
     quickFacts: [
       { label: "Phase", value: "Phase 2 · pre-launch per supplied update" },
@@ -442,7 +443,9 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
       { label: "Homes", value: "1,261 units" },
       { label: "Configurations", value: "3, 3.5 and 4 BHK" },
       { label: "Area range", value: "3,100–4,900 sq. ft. plus private terraces" },
-      { label: "Sale update", value: "Towers 3, 4 and 5 listed open for sale" },
+      { label: "Price", value: "Starting from ₹4 Cr* per supplied update" },
+      { label: "TG RERA", value: "P02400010916" },
+      { label: "Status", value: "Coming soon · EOI closing shortly" },
     ],
     amenities: [
       "Jogging loop, pedestrian path and cycling path", "Senior garden and reflexology pathway", "Outdoor gym",

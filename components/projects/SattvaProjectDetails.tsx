@@ -55,6 +55,31 @@ export function SattvaProjectDetails({ project }: { project: FeaturedProject }) 
         </section>
       )}
 
+      {project.video && (
+        <section className="section-pad bg-white">
+          <div className="container-xl px-6 lg:px-12">
+            <FadeIn>
+              <div className="mb-8 max-w-2xl"><span className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-dark">Project film</span><h2 className="mt-3 font-display text-3xl font-semibold text-navy md:text-4xl">Every day feels like a staycation</h2><p className="mt-3 text-sm leading-relaxed text-slate/70">Explore the lifestyle and recreation story supplied for Sattva Lago at Neopolis, Kokapet.</p></div>
+              <div className="overflow-hidden rounded-xl2 bg-navy shadow-soft">
+                <div className="relative">
+                  <video className="aspect-video w-full" controls playsInline preload="metadata" poster={project.coverImage} aria-label={`${project.name} project video`}>
+                    <source src={project.video} type="video/mp4" />
+                    Your browser does not support the project video.
+                  </video>
+                  <div className="pointer-events-none absolute left-4 top-4 rounded-lg bg-white/95 px-3 py-2 shadow-lg backdrop-blur-sm">
+                    <Image src="/logo-full-dark.png" alt="Kairos Home Realty" width={128} height={48} className="h-8 w-auto object-contain" />
+                  </div>
+                </div>
+                <div className="bg-navy px-6 py-7 text-center md:px-10">
+                  <p className="font-display text-xl leading-relaxed text-white md:text-2xl">From the house search to the house-warming ceremony, we are with you.</p>
+                  <p className="mt-3 text-sm leading-relaxed text-white/70">Buy, sell and finance with one trusted point of contact—including complete home-loan solutions.</p>
+                </div>
+              </div>
+            </FadeIn>
+          </div>
+        </section>
+      )}
+
       {project.amenities && (
         <section className="section-pad bg-white">
           <div className="container-xl px-6 lg:px-12">
